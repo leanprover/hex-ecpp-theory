@@ -31,10 +31,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "116f230a3e48bc0884dae592756a7a54d9bd5241",
+      "rev": "b21d200e360d513ce69ec079db79bac2839fe74b",
       "name": "HexECPP",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.11.0",
+      "inputRev": "v0.12.0",
       "inherited": false,
       "configFile": "lakefile.toml"
     },
@@ -43,10 +43,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "5ff630baa3c45e77e6671781ed7b2054b4079e97",
+      "rev": "a1c09bf31790cc6f9d4869d97fcd736c1ef7ef68",
       "name": "HexPrimality",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.11.0",
+      "inputRev": "v0.12.0",
       "inherited": false,
       "configFile": "lakefile.toml"
     },
@@ -58,7 +58,7 @@
       "rev": "5ae42d0127e49eb3973ae01a5304a7adb2a9ee65",
       "name": "HexArith",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.11.0",
+      "inputRev": "v0.12.0",
       "inherited": false,
       "configFile": "lakefile.lean"
     },
@@ -70,7 +70,7 @@
       "rev": "f3ec4bd78149d07b4fd2372010563334f285b37e",
       "name": "HexBasic",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.11.0",
+      "inputRev": "v0.12.0",
       "inherited": true,
       "configFile": "lakefile.toml"
     },
@@ -187,10 +187,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "a2a8335d793b59d4e2f2c594d65ce7c50125ca43",
+      "rev": "9212aeefc423d3f5d95f2f167b8eac2299174cbe",
       "name": "HexPrimalityTheory",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.11.0",
+      "inputRev": "v0.12.0",
       "inherited": false,
       "configFile": "lakefile.toml"
     }
