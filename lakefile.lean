@@ -5,17 +5,17 @@ package «hex-ecpp-theory» where
   leanOptions := #[⟨`doc.verso, true⟩, ⟨`doc.verso.suggestions, false⟩]
 
 require HexArith from git
-  "https://github.com/leanprover/hex-arith.git" @ "v0.12.0"
+  "https://github.com/leanprover/hex-arith.git" @ "v0.13.0"
 require HexPrimality from git
-  "https://github.com/leanprover/hex-primality.git" @ "v0.12.0"
+  "https://github.com/leanprover/hex-primality.git" @ "v0.13.0"
 require HexECPP from git
-  "https://github.com/leanprover/hex-ecpp.git" @ "v0.12.0"
+  "https://github.com/leanprover/hex-ecpp.git" @ "v0.13.0"
 require HexPrimalityTheory from git
-  "https://github.com/leanprover/hex-primality-theory.git" @ "v0.12.0"
+  "https://github.com/leanprover/hex-primality-theory.git" @ "v0.13.0"
 require TauCeti from git
-  "https://github.com/TauCetiProject/TauCeti.git" @ "1c497c347f615b3087cb605f8cf743e591376105"
+  "https://github.com/TauCetiProject/TauCeti.git" @ "1f9b4414105d86e487a4ac4c3d3397076a44d0d2"
 require mathlib from git
-  "https://github.com/leanprover-community/mathlib4.git" @ "6b7abb3c7686292736be2955bd3eb9ebf63b456a"
+  "https://github.com/leanprover-community/mathlib4.git" @ "074063781836922cb02701cd12943c9f51731afa"
 
 target hexecpppariio pkg : FilePath := do
   let oFile := pkg.dir / defaultBuildDir / "HexECPPTheory" / "ffi" / "pari_pipe.o"
